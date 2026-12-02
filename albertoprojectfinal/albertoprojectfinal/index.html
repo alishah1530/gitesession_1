@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Alberto Clock Luxury | Premium Watches</title>
+
+    <!-- Bootstrap 5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ==============================
+         LUXURY NAVBAR
+    ============================== -->
+
+    <nav class="navbar navbar-expand-lg luxury-navbar sticky-top">
+
+        <div class="container-fluid navbar-container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="#home">
+                <img src="Alberto Luxury Watch Emblem.png" alt="Alberto Clock Luxury" class="brand-logo">
+            </a>
+
+            <!-- MOBILE TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#luxuryNavbar"
+                aria-controls="luxuryNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- NAVIGATION -->
+            <div class="collapse navbar-collapse" id="luxuryNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#collections">Collections</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="#collections" class="nav-cta">
+                            Explore Watches <span>→</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+    <div id="carouselExampleCaptions" class="carousel slide">
+        <div class="carousel-indicators">
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="0" class="active"
+                aria-current="true" aria-label="Slide 1"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="1"
+                aria-label="Slide 2"></button>
+            <button type="button" data-bs-target="#carouselExampleCaptions" data-bs-slide-to="2"
+                aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img id="" src="Luxury Watch Boutique Portrait.png"class="d-block w-100" alt="...">
+                <!-- <div class="carousel-caption d-none d-md-block">
+                    <h5>First slide label</h5>
+                    <p>Some representative placeholder content for the first slide.</p>
+                </div> -->
+            </div>
+            <div class="carousel-item">
+                <img id="" src="Alberto Luxury Watch Banner.png" class="d-block w-100" alt="...">
+                <!-- <div class="carousel-caption d-none d-md-block">
+                    <h5>Second slide label</h5>
+                    <p>Some representative placeholder content for the second slide.</p>
+                </div> -->
+            </div>
+            <div class="carousel-item">
+                <img id="" src="Alberto Luxury Watch Sale Banner.png" class="d-block w-100" alt="...">
+                <!-- <div class="carousel-caption d-none d-md-block">
+                    <h5>Third slide label</h5>
+                    <p>Some representative placeholder content for the third slide.</p>
+                </div> -->
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleCaptions"
+            data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+
+    </div>
+    <!-- ==============================
+         HERO SECTION
+    ============================== -->
+
+    <section class="hero-section" id="home">
+
+        <div class="hero-content">
+
+            <span class="hero-subtitle">
+                THE ART OF TIME
+            </span>
+
+            <h1>
+                WHERE TIME MEETS
+                <span>LUXURY</span>
+            </h1>
+
+            <p>
+                Discover timeless elegance with our exclusive
+                collection of luxury watches.
+            </p>
+
+            <a href="#collections" class="hero-btn">
+                DISCOVER COLLECTION <span>→</span>
+            </a>
+
+        </div>
+
+    </section>
+
+
+    <!-- ==============================
+         PRODUCTS SECTION
+    ============================== -->
+
+    <section class="product-section" id="collections">
+
+        <div class="container-fluid">
+
+            <div class="section-heading">
+                <span>TIMELESS ELEGANCE</span>
+                <h2>OUR COLLECTIONS</h2>
+                <p>Explore our exclusive luxury watch collection.</p>
+            </div>
+
+            <!-- CATEGORY FILTER -->
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="gold">Gold</button>
+                <button class="filter-btn" data-filter="silver">Silver</button>
+                <button class="filter-btn" data-filter="black">Black</button>
+            </div>
+
+            <!-- PRODUCT CARDS ARE ADDED HERE BY JAVASCRIPT -->
+            <div class="main1" id="productContainer"></div>
+
+            <!-- EXPLORE LINK (only appears when more products exist than the 2 rows shown) -->
+            <div class="explore-wrap" id="exploreWrap" hidden>
+                <a href="all-watches.html" class="explore-link" id="exploreLink">Explore All Watches <span>→</span></a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==============================
+         ABOUT SECTION
+    ============================== -->
+
+    <section class="about-section" id="about">
+
+        <span>OUR STORY</span>
+
+        <h2>ABOUT ALBERTO CLOCK</h2>
+
+        <p>
+            At Alberto Clock Luxury, we believe a watch is more than
+            just a timepiece. It represents elegance, personality
+            and timeless sophistication.
+        </p>
+
+
+    <!-- ==============================
+         CONTACT SECTION
+    ============================== -->
+
+<section class="contact-section" id="contact">
+
+    <div class="contact-heading">
+        <span>GET IN TOUCH</span>
+        <h2>CONTACT US</h2>
+
+        <p>
+            Interested in our luxury watch collection?
+            Get in touch with us today.
+        </p>
+    </div>
+
+    <div class="contact-content">
+
+        <div class="contact-left">
+
+            <form class="contact-form">
+
+                <label for="name">Your Name</label>
+                <input type="text" id="name"
+                placeholder="Enter your name" required>
+
+                <label for="email">Your Email</label>
+                <input type="email" id="email"
+                placeholder="Enter your email" required>
+
+                <label for="message">Your Message</label>
+                <textarea id="message" rows="5"
+                placeholder="Write your message here..."
+                required></textarea>
+
+                <button type="submit">SEND MESSAGE →</button>
+
+            </form>
+
+        </div>
+
+        <div class="contact-right">
+
+            <h3>FIND OUR LOCATION</h3>
+
+            <p>Visit Alberto Watch Company</p>
+
+            <iframe
+                src="https://www.google.com/maps?q=Karachi%2C%20Pakistan&output=embed"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+
+    <footer class="footer">
+
+        <h3>ALBERTO <span>CLOCK</span></h3>
+
+        <p>WHERE TIME MEETS LUXURY</p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Alberto Clock Luxury. All Rights Reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP 5.3.8 JS BUNDLE -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- PRODUCTS DATA (shared by all pages) -->
+    <script src="products.js"></script>
+
+    <!-- CATEGORY FILTER + 2 ROW LIMIT -->
+    <script>
+        const MAX_ROWS = 2;   // how many rows of products show on the landing page
+
+        // the page each category's "Explore" link goes to
+        const categoryPages = {
+            all: { url: "all-watches.html", label: "All Watches" },
+            gold: { url: "gold-watches.html", label: "Gold Watches" },
+            silver: { url: "silver-watches.html", label: "Silver Watches" },
+            black: { url: "black-watches.html", label: "Black Watches" }
+        };
+
+        const container = document.getElementById("productContainer");
+        const filterButtons = document.querySelectorAll(".filter-btn");
+        const exploreWrap = document.getElementById("exploreWrap");
+        const exploreLink = document.getElementById("exploreLink");
+        let currentCategory = "all";
+
+        // hide every card that falls below the 2nd row
+        function limitRows() {
+            const cards = container.querySelectorAll(".card");
+            const rowTops = [];
+            let hiddenCount = 0;
+
+            cards.forEach(function (card) {
+                card.classList.remove("hide-extra");   // reset first
+            });
+
+            cards.forEach(function (card) {
+                const top = card.offsetTop;
+                if (!rowTops.includes(top)) {
+                    rowTops.push(top);                 // a new row started
+                }
+                if (rowTops.length > MAX_ROWS) {
+                    card.classList.add("hide-extra");
+                    hiddenCount++;
+                }
+            });
+
+            // show the Explore link only if some products were hidden
+            if (hiddenCount > 0) {
+                const page = categoryPages[currentCategory];
+                exploreLink.href = page.url;
+                exploreLink.innerHTML = "Explore " + page.label + " <span>→</span>";
+                exploreWrap.hidden = false;
+            } else {
+                exploreWrap.hidden = true;
+            }
+        }
+
+        function showProducts(category) {
+            currentCategory = category;
+
+            const filtered = category === "all"
+                ? products
+                : products.filter(function (product) {
+                    return product.category === category;
+                });
+
+            container.innerHTML = filtered.map(function (product) {
+                return createCard(product, "#contact");
+            }).join("");
+
+            limitRows();
+        }
+
+        filterButtons.forEach(function (button) {
+            button.addEventListener("click", function () {
+                filterButtons.forEach(function (btn) {
+                    btn.classList.remove("active");
+                });
+                button.classList.add("active");
+
+                showProducts(button.dataset.filter);
+            });
+        });
+
+        // cards per row changes with screen size, so re-check on resize
+        window.addEventListener("resize", limitRows);
+
+        // show all products when the page first loads
+        showProducts("all");
+    </script>
+    <!-- <section class="about-us">
+  <div class="about-image">
+    <img src="watch.jpg" alt="Luxury Watch">
+  </div> -->
+<!-- 
+  <div class="about-content">
+    <h1>ABOUT ALBERTO CLOCK</h1>
+
+    <h2>TIMELESS ELEGANCE</h2>
+
+    <p>
+      At ALBERTO CLOCK, we believe that a watch
+      is more than just a timepiece. It represents
+      elegance, confidence and timeless style.
+      Our mission is to bring luxury and
+      sophistication to every moment.
+    </p>
+
+    <a href="#collection" class="about-btn">
+      Explore Collection
+    </a>
+  </div>
+<- </section> --> 
+
+</body>
+
+</html>

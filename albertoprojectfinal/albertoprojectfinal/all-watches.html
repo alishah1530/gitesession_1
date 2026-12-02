@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>All Watches | Alberto Clock Luxury</title>
+
+    <!-- Bootstrap 5.3.8 -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body data-category="all">
+
+    <!-- ==============================
+         LUXURY NAVBAR
+    ============================== -->
+
+    <nav class="navbar navbar-expand-lg luxury-navbar sticky-top">
+
+        <div class="container-fluid navbar-container">
+
+            <!-- LOGO -->
+            <a class="navbar-brand" href="index.html#home">
+                <img src="Alberto Luxury Watch Emblem.png" alt="Alberto Clock Luxury" class="brand-logo">
+            </a>
+
+            <!-- MOBILE TOGGLER -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#luxuryNavbar"
+                aria-controls="luxuryNavbar" aria-expanded="false" aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+
+            </button>
+
+            <!-- NAVIGATION -->
+            <div class="collapse navbar-collapse" id="luxuryNavbar">
+
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#home">Home</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html#collections">Collections</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#about">About Us</a>
+                    </li>
+
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html#contact">Contact</a>
+                    </li>
+
+                    <li class="nav-item ms-lg-3">
+                        <a href="all-watches.html" class="nav-cta">
+                            Explore Watches <span>→</span>
+                        </a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+        </div>
+    </nav>
+
+
+    <!-- ==============================
+         PAGE BANNER
+    ============================== -->
+
+    <section class="page-banner">
+        <span>OUR COLLECTIONS</span>
+        <h1>ALL WATCHES</h1>
+        <p>Browse our complete luxury watch collection.</p>
+    </section>
+
+
+    <!-- ==============================
+         PRODUCTS SECTION
+    ============================== -->
+
+    <section class="product-section" id="collections">
+
+        <div class="container-fluid">
+
+            <!-- CATEGORY LINKS -->
+            <div class="filter-buttons">
+                <a href="all-watches.html" class="filter-btn active">All</a>
+                <a href="gold-watches.html" class="filter-btn">Gold</a>
+                <a href="silver-watches.html" class="filter-btn">Silver</a>
+                <a href="black-watches.html" class="filter-btn">Black</a>
+            </div>
+
+            <!-- PRODUCT CARDS ARE ADDED HERE BY JAVASCRIPT -->
+            <div class="main1" id="productContainer"></div>
+
+            <!-- BACK LINK -->
+            <div class="explore-wrap">
+                <a href="index.html#collections" class="explore-link"><span>←</span> Back to Home</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ==============================
+         FOOTER
+    ============================== -->
+
+    <footer class="footer">
+
+        <h3>ALBERTO <span>CLOCK</span></h3>
+
+        <p>WHERE TIME MEETS LUXURY</p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            © 2026 Alberto Clock Luxury. All Rights Reserved.
+        </small>
+
+    </footer>
+
+
+    <!-- BOOTSTRAP 5.3.8 JS BUNDLE -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- PRODUCTS DATA + PAGE SCRIPT -->
+    <script src="products.js"></script>
+    <script src="category.js"></script>
+
+</body>
+
+</html>
